@@ -4,7 +4,7 @@ Fully generated repository with no manual edits or vibe coding: https://github.c
 
 After generation without some human interaction:
 
-flutter analyze
+```flutter analyze
 Resolving dependencies... 
 Downloading packages... 
   characters 1.4.0 (1.4.1 available)
@@ -17,7 +17,7 @@ Got dependencies!
 6 packages have newer versions incompatible with dependency constraints.
 Try `flutter pub outdated` for more information.
 Analyzing flutter_flame_snake...                                        
-No issues found! (ran in 0.7s)
+No issues found! (ran in 0.7s)```
 
 
 ---------------------------- LOG HERE -----------------------------------------
