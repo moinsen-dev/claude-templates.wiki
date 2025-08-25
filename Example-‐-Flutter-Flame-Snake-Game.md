@@ -3,6 +3,7 @@ This is the complete log of the claude-wizard use. You have only to enter a few 
 Fully generated repository with no manual edits or vibe coding: https://github.com/moinsen-dev/flutter_flame_snake
 
 After generation without some human interaction:
+
 flutter analyze
 Resolving dependencies... 
 Downloading packages... 
